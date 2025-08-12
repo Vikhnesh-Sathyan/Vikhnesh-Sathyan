@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I'm Vikhnesh Sathyan  
+🚀 MCA Graduate | Entry-Level Full-Stack Developer | Passionate Learner  
 
-<!--
-**Vikhnesh-Sathyan/Vikhnesh-Sathyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Tech Stack  
+- **Frontend:** Angular, React, HTML, CSS, JavaScript  
+- **Backend:** Node.js, Express  
+- **Database:** MySQL, MongoDB  
+- **Programming Languages:** Python, Java  
 
-Here are some ideas to get you started:
+## 📂 Featured Projects  
+- **EduTech Platform** — Full-stack student management system built with Angular, Node.js, and MySQL  
+- **Hyperlocal Services** — MERN stack marketplace for local services  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me  
+- [LinkedIn](https://www.linkedin.com/in/vikhnesh-sathyan-80a433221/)  
+- [GitHub](https://github.com/Vikhnesh-Sathyan)  
