@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Vikhnesh Sathyan
 
-🎓 MCA Graduate | Entry-Level Full-Stack Developer | MERN Stack Enthusiast
+🎓 MCA Graduate | Entry-Level Full-Stack Developer 
 
 ## 💻 Tech Stack
 
