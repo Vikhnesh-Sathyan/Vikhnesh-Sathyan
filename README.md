@@ -33,6 +33,6 @@ A MERN stack web application developed during my internship for hiring local pro
 
 ## 📫 Connect with Me
 
-📧 **Email:** : vikhneshsathyan007@gmail.com
+📧 **Email :**  vikhneshsathyan007@gmail.com
 
-🔗 **LinkedIn:** linkedin.com/in/vikhnesh-sathyan-80a433221
+🔗 **LinkedIn :** linkedin.com/in/vikhnesh-sathyan-80a433221
